@@ -1,0 +1,12 @@
+{
+	"files.exclude": {
+		"**/.git": true,
+		"**/.svn": true,
+		"**/.hg": true,
+		"**/CVS": true,
+		"**/.DS_Store": true,
+		"**/*.o": true,
+		"**/*.exe": true,
+	},
+	"cmake.sourceDirectory": "C:/Users/crist/Raylib-CPP-Starter-Template-for-VSCODE-V2-main/Raylib-CPP-Starter-Template-for-VSCODE-V2-main/src"
+}
