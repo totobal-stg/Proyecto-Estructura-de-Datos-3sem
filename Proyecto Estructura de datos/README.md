@@ -3,8 +3,8 @@
 Proyecto Final de **Estructuras de Datos II** — Ing. en Sistemas Computacionales, UAA.
 Profesor: Eduardo Serna-Pérez
 
-**Integrantes:** [COMPLETAR]
-**Grupo:** [COMPLETAR]
+**Integrantes:** Cristobal Adrian Esparza Zavala & Noe Salvador Cuellar Jimenez
+**Grupo:** 3°C
 
 ## Descripción
 Juego 8-puzzle en C++ con gráficos en [raylib](https://www.raylib.com). Tiene dos modos:
@@ -45,4 +45,4 @@ Puntos = máximo entre 100 y (base − 10 × movimientos). Base 1000 en el nivel
 | `Modo` → `ModoManual`, `ModoInteligente` | Clase abstracta y sus hijas (herencia y polimorfismo) |
 
 ## Documentación
-El reporte en PDF está en [COMPLETAR: ruta o enlace dentro del repositorio].
+https://github.com/totobal-stg/Proyecto-Estructura-de-Datos-3sem/tree/main/Proyecto%20Estructura%20de%20datos
